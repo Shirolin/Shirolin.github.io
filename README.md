@@ -2,6 +2,8 @@
 
 Shirolin 的个人技术博客与知识库源码仓库。基于 **Hexo** 静态博客框架与 **Butterfly** 主题构建，自动部署至 GitHub Pages。
 
+> 🔗 **在线访问博客**：[**Vercel 镜像 (vercel.app) ↗**](https://shirolin-github-io.vercel.app) · [**GitHub Pages 主站 ↗**](https://shirolin.github.io)
+
 ## 🛠️ 技术栈
 
 - **框架**: Hexo 8.x
