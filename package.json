@@ -52,10 +52,12 @@
     "brace-expansion@2": "2.1.7",
     "brace-expansion@5": "5.0.12",
     "compression": "1.8.2",
-    "dompurify": "3.4.17",
+    "cross-spawn@7": "7.1.1",
+    "dompurify": "3.5.0",
     "js-yaml@3": "3.15.2",
     "js-yaml@4": "4.3.2",
     "moment": "2.31.0",
-    "morgan": "1.12.1"
+    "morgan": "1.12.1",
+    "ws@8": "8.23.0"
   }
 }
